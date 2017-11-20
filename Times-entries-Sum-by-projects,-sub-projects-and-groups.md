@@ -1,4 +1,5 @@
-`<% 
+
+<% 
   begin_date = Date.today.beginning_of_month
   end_date   = Date.today.end_of_month
 %>
